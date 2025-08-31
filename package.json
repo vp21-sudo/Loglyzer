@@ -1,0 +1,13 @@
+{
+  "name": "loglyzer",
+  "scripts": {
+    "start": "bun run src/server/ts",
+    "dev": "bun run --hot src/server.ts"
+  },
+  "dependencies": {
+    "hono": "^4.9.5"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  }
+}

@@ -1,0 +1,19 @@
+[2025-08-31 09:12:14] [INFO]  Server started on http://localhost:4000
+[2025-08-31 09:12:18] [INFO] [alpha-tenant] User signup successful: user=alice@example.com
+[2025-08-31 09:12:19] [DEBUG] [alpha-tenant] Sending welcome email to alice@example.com
+[2025-08-31 09:12:20] [ERROR] [alpha-tenant] Failed to send email: Connection reset by peer
+[2025-08-31 09:13:02] [INFO] [beta-tenant] User login successful: user=bob@example.com
+[2025-08-31 09:13:10] [DEBUG] [beta-tenant] GET /api/orders?page=1&limit=20
+[2025-08-31 09:13:12] [WARN] [beta-tenant] Query took too long (3.2s) - consider adding index
+[2025-08-31 09:13:14] [INFO] [beta-tenant] Orders fetched: count=20
+[2025-08-31 09:14:05] [ERROR] [gamma-tenant] MongoDB connection timeout - retrying (attempt=1)
+[2025-08-31 09:14:08] [INFO] [gamma-tenant] MongoDB connection restored
+[2025-08-31 09:14:35] [DEBUG] [alpha-tenant] POST /api/projects body={name:"Website Revamp"}
+[2025-08-31 09:14:36] [INFO] [alpha-tenant] Project created: id=64f3ab20c93d2
+[2025-08-31 09:15:04] [ERROR] [alpha-tenant] Error updating project id=64f3ab20c93d2: ValidationError: "deadline" must be a valid date
+[2025-08-31 09:15:55] [INFO] [delta-tenant] User logout successful: user=carol@example.com
+[2025-08-31 09:16:10] [DEBUG] [beta-tenant] CRON job started: analytics-report
+[2025-08-31 09:16:45] [INFO] [beta-tenant] Analytics report generated: rows=134
+[2025-08-31 09:17:01] [WARN] [system] High CPU usage detected on worker-2 (85%)
+[2025-08-31 09:17:15] [ERROR] [gamma-tenant] Payment processing failed: user=david@example.com, reason="Card declined"
+[2025-08-31 09:17:22] [INFO] [gamma-tenant] Payment retried successfully: txnId=TXN78432
